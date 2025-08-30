@@ -25,3 +25,28 @@ window.addEventListener("resize", handleResize);
 
 // Run once on load too
 handleResize();
+
+const loginLink = document.getElementById("loginLink");
+const logoutLink = document.getElementById("logoutLink");
+
+// Check if user is logged in (localStorage has "user")
+function checkAuth() {
+  const user = JSON.parse(localStorage.getItem("user"));
+  if (user) {
+    loginLink.style.display = "none"; // hide login
+    logoutLink.style.display = "inline-block"; // show logout
+  } else {
+    loginLink.style.display = "inline-block"; // show login
+    logoutLink.style.display = "none"; // hide logout
+  }
+}
+
+// Run on page load
+checkAuth();
+
+// Handle logout
+logoutLink.addEventListener("click", () => {
+  localStorage.removeItem("user"); // clear saved user
+  alert("Logged out!");
+  checkAuth(); // update UI
+});

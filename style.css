@@ -34,16 +34,16 @@ body {
   z-index: 1000;
 }
 
-.navbar .logo {
+.logo {
   width: 150px;
 }
-.navbar .logo img {
+.logo img {
   width: 100%;
 }
-
 .navbar ul {
   display: flex;
   list-style: none;
+  align-items: center;
   gap: 25px;
 }
 
@@ -90,6 +90,27 @@ body {
 
 .navbar ul li:hover .dropdown {
   display: block;
+}
+
+.navbar ul .btn {
+  padding: 12px 25px;
+  background-color: var(--primary);
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  width: fit-content;
+}
+.navbar ul .loginLink:hover a {
+  color: #333;
+}
+
+.btn:hover {
+  background-color: rgb(243, 80, 52);
+}
+.logoutLink {
+  display: none;
 }
 
 /* Search Bar */
