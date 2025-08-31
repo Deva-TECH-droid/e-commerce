@@ -2,7 +2,6 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Poppins", sans-serif;
 }
 :root {
   --bg-secondary: #0b0f14;
@@ -26,7 +25,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 30px;
+  padding: 10px 30px;
   background-color: var(--bg-primary);
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   position: sticky;
@@ -35,7 +34,7 @@ body {
 }
 
 .logo {
-  width: 150px;
+  width: 120px;
 }
 .logo img {
   width: 100%;
@@ -94,7 +93,7 @@ body {
 
 .navbar ul .btn {
   padding: 12px 25px;
-  background-color: var(--primary);
+  /* background-color: var(--primary); */
   font-size: 1rem;
   border: none;
   border-radius: 8px;
@@ -109,8 +108,50 @@ body {
 .btn:hover {
   background-color: rgb(243, 80, 52);
 }
-.logoutLink {
+/* .logoutLink {
   display: none;
+} */
+
+.user-menu {
+  display: none;
+  position: relative;
+}
+
+.user-menu .avatar-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.user-menu .avatar-btn {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background: tomato;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.user-menu .dropdown {
+  display: none;
+  position: absolute;
+  top: 45px;
+  right: 0;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  list-style: none;
+  padding: 10px 0;
+  min-width: 120px;
+  z-index: 1000;
+}
+.user-menu .dropdown li {
+  padding: 8px 15px;
 }
 
 /* Search Bar */
